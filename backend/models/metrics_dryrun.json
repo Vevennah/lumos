@@ -1,0 +1,49 @@
+{
+  "cohort": {
+    "dyslexia_prevalence": 0.10000000149011612,
+    "dyscalculia_prevalence": 0.05999999865889549,
+    "comorbid_prevalence": 0.0243500005453825,
+    "P(dcl | dys)": 0.2434999942779541,
+    "P(dys | dcl)": 0.40583333373069763
+  },
+  "n": 20000,
+  "split": [
+    14000,
+    3000,
+    3000
+  ],
+  "features": [
+    "pa_theta",
+    "pa_acc",
+    "pa_logrt",
+    "ra_theta",
+    "ra_acc",
+    "ra_logrt",
+    "ns_theta",
+    "ns_acc",
+    "ns_logrt",
+    "ar_theta",
+    "ar_acc",
+    "ar_logrt",
+    "wm_theta",
+    "wm_acc",
+    "wm_logrt",
+    "age"
+  ],
+  "disclaimer": "Simulation only. No clinical accuracy is implied.",
+  "logistic_regression": {
+    "dyslexia": {
+      "auroc": 0.8795,
+      "auprc": 0.5091
+    },
+    "dyscalculia": {
+      "auroc": 0.9122,
+      "auprc": 0.4515
+    },
+    "comorbidity": {
+      "auroc": 0.9224,
+      "auprc": 0.324
+    },
+    "coherence_violations": 0.1893
+  }
+}

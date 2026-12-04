@@ -1,0 +1,5 @@
+# Server only (runs the trained model with NumPy)
+flask>=3.0
+numpy>=1.24
+# Optional: real SHAP library for per-child explanations (otherwise exact domain-level Shapley values are used)
+# shap>=0.44

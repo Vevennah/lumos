@@ -1,0 +1,215 @@
+{
+  "cohort": {
+    "dyslexia_prevalence": 0.10000000149011612,
+    "dyscalculia_prevalence": 0.05999999865889549,
+    "comorbid_prevalence": 0.0243500005453825,
+    "P(dcl | dys)": 0.2434999942779541,
+    "P(dys | dcl)": 0.40583333373069763
+  },
+  "n": 20000,
+  "split": [
+    14000,
+    3000,
+    3000
+  ],
+  "features": [
+    "pa_theta",
+    "pa_acc",
+    "pa_logrt",
+    "ra_theta",
+    "ra_acc",
+    "ra_logrt",
+    "ns_theta",
+    "ns_acc",
+    "ns_logrt",
+    "ar_theta",
+    "ar_acc",
+    "ar_logrt",
+    "wm_theta",
+    "wm_acc",
+    "wm_logrt",
+    "age"
+  ],
+  "disclaimer": "Simulation only. No clinical accuracy is implied.",
+  "logistic_regression": {
+    "dyslexia": {
+      "auroc": 0.8795,
+      "auprc": 0.5091
+    },
+    "dyscalculia": {
+      "auroc": 0.9122,
+      "auprc": 0.4515
+    },
+    "comorbidity": {
+      "auroc": 0.9224,
+      "auprc": 0.324
+    },
+    "coherence_violations": 0.1893
+  },
+  "lambda_sweep": [
+    {
+      "lambda": 0.0,
+      "val_com_auprc": 0.4582,
+      "val_violations": 0.2
+    },
+    {
+      "lambda": 5.0,
+      "val_com_auprc": 0.4591,
+      "val_violations": 0.1737
+    },
+    {
+      "lambda": 10.0,
+      "val_com_auprc": 0.4572,
+      "val_violations": 0.1607
+    },
+    {
+      "lambda": 20.0,
+      "val_com_auprc": 0.458,
+      "val_violations": 0.136
+    },
+    {
+      "lambda": 40.0,
+      "val_com_auprc": 0.4639,
+      "val_violations": 0.045
+    }
+  ],
+  "per_seed": [
+    {
+      "seed": 0,
+      "lambda": 40.0,
+      "cr_mtsn": {
+        "dyslexia": {
+          "auroc": 0.8742,
+          "auprc": 0.4958
+        },
+        "dyscalculia": {
+          "auroc": 0.9075,
+          "auprc": 0.4325
+        },
+        "comorbidity": {
+          "auroc": 0.9254,
+          "auprc": 0.3422
+        },
+        "coherence_violations": 0.0417
+      },
+      "single_task": {
+        "dyslexia": {
+          "auroc": 0.8771,
+          "auprc": 0.5054
+        },
+        "dyscalculia": {
+          "auroc": 0.9109,
+          "auprc": 0.4489
+        },
+        "comorbidity": {
+          "auroc": 0.9285,
+          "auprc": 0.3142
+        },
+        "coherence_violations": 0.1207
+      }
+    }
+  ],
+  "chosen_lambda": 40.0,
+  "calibrated_test": {
+    "dyslexia": {
+      "auroc": 0.8742,
+      "auprc": 0.4958
+    },
+    "dyscalculia": {
+      "auroc": 0.9075,
+      "auprc": 0.4325
+    },
+    "comorbidity": {
+      "auroc": 0.9254,
+      "auprc": 0.3422
+    },
+    "coherence_violations": 0.0
+  },
+  "comorbidity_ece": {
+    "before_platt": 0.11,
+    "after_platt": 0.0088
+  },
+  "block_permutation_auroc_drop": {
+    "pa": {
+      "dyslexia": 0.0804,
+      "dyscalculia": -0.0049,
+      "comorbidity": 0.02
+    },
+    "ra": {
+      "dyslexia": 0.0985,
+      "dyscalculia": 0.0045,
+      "comorbidity": 0.0474
+    },
+    "ns": {
+      "dyslexia": 0.0007,
+      "dyscalculia": 0.048,
+      "comorbidity": 0.023
+    },
+    "ar": {
+      "dyslexia": 0.0034,
+      "dyscalculia": 0.1287,
+      "comorbidity": 0.0816
+    },
+    "wm": {
+      "dyslexia": 0.0238,
+      "dyscalculia": 0.0892,
+      "comorbidity": 0.0896
+    }
+  },
+  "shap_global_mean_abs": {
+    "dyslexia": {
+      "pa_theta": 1.99,
+      "pa_acc": 0.727,
+      "pa_logrt": 1.545,
+      "ra_theta": 2.434,
+      "ra_acc": 0.749,
+      "ra_logrt": 1.936,
+      "ns_theta": 0.339,
+      "ns_acc": 0.335,
+      "ns_logrt": 0.074,
+      "ar_theta": 0.896,
+      "ar_acc": 0.171,
+      "ar_logrt": 0.11,
+      "wm_theta": 1.451,
+      "wm_acc": 0.553,
+      "wm_logrt": 0.192,
+      "age": 1.464
+    },
+    "dyscalculia": {
+      "pa_theta": 0.551,
+      "pa_acc": 0.059,
+      "pa_logrt": 0.143,
+      "ra_theta": 0.718,
+      "ra_acc": 0.185,
+      "ra_logrt": 0.091,
+      "ns_theta": 1.422,
+      "ns_acc": 0.359,
+      "ns_logrt": 0.565,
+      "ar_theta": 1.11,
+      "ar_acc": 0.665,
+      "ar_logrt": 1.156,
+      "wm_theta": 1.337,
+      "wm_acc": 0.792,
+      "wm_logrt": 0.459,
+      "age": 1.011
+    },
+    "comorbidity": {
+      "pa_theta": 0.364,
+      "pa_acc": 0.124,
+      "pa_logrt": 0.112,
+      "ra_theta": 0.542,
+      "ra_acc": 0.143,
+      "ra_logrt": 0.271,
+      "ns_theta": 0.41,
+      "ns_acc": 0.091,
+      "ns_logrt": 0.053,
+      "ar_theta": 0.192,
+      "ar_acc": 0.243,
+      "ar_logrt": 0.309,
+      "wm_theta": 0.525,
+      "wm_acc": 0.353,
+      "wm_logrt": 0.154,
+      "age": 0.407
+    }
+  }
+}

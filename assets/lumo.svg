@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Lumo the owl">
+  <style>
+    .lid { transform-origin: center; animation: blink 4s infinite; transform-box: fill-box; }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(0); } 95% { transform: scaleY(1); } }
+    .wing-l { transform-origin: 52px 120px; animation: flapL 3s ease-in-out infinite; }
+    .wing-r { transform-origin: 148px 120px; animation: flapR 3s ease-in-out infinite; }
+    @keyframes flapL { 0%, 80%, 100% { transform: rotate(0); } 88% { transform: rotate(14deg); } }
+    @keyframes flapR { 0%, 80%, 100% { transform: rotate(0); } 88% { transform: rotate(-14deg); } }
+  </style>
+  <!-- sparkle -->
+  <path d="M168 28 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#ffd97a"/>
+  <path d="M26 52 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#8fd3f4"/>
+  <!-- ear tufts -->
+  <path d="M58 52 L48 18 L84 44 Z" fill="#8b6fd6"/>
+  <path d="M142 52 L152 18 L116 44 Z" fill="#8b6fd6"/>
+  <!-- wings -->
+  <ellipse class="wing-l" cx="44" cy="122" rx="18" ry="40" fill="#8b6fd6"/>
+  <ellipse class="wing-r" cx="156" cy="122" rx="18" ry="40" fill="#8b6fd6"/>
+  <!-- body -->
+  <ellipse cx="100" cy="112" rx="62" ry="72" fill="#b79cf2"/>
+  <ellipse cx="100" cy="138" rx="38" ry="42" fill="#e9e0ff"/>
+  <!-- belly feathers -->
+  <path d="M82 126 q6 6 12 0 M106 126 q6 6 12 0 M94 142 q6 6 12 0 M82 156 q6 6 12 0 M106 156 q6 6 12 0" stroke="#c9b6f5" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="74" cy="84" r="24" fill="#fff"/>
+  <circle cx="126" cy="84" r="24" fill="#fff"/>
+  <circle cx="78" cy="86" r="11" fill="#3b2a66"/>
+  <circle cx="122" cy="86" r="11" fill="#3b2a66"/>
+  <circle cx="82" cy="81" r="4" fill="#fff"/>
+  <circle cx="126" cy="81" r="4" fill="#fff"/>
+  <ellipse class="lid" cx="74" cy="84" rx="25" ry="25" fill="#b79cf2"/>
+  <ellipse class="lid" cx="126" cy="84" rx="25" ry="25" fill="#b79cf2"/>
+  <!-- cheeks -->
+  <circle cx="56" cy="110" r="7" fill="#f7a8c8" opacity=".7"/>
+  <circle cx="144" cy="110" r="7" fill="#f7a8c8" opacity=".7"/>
+  <!-- beak -->
+  <path d="M92 104 L108 104 L100 118 Z" fill="#ffc94d" stroke="#f0ad2a" stroke-width="2" stroke-linejoin="round"/>
+  <!-- feet -->
+  <path d="M84 182 l-6 8 M84 182 l0 9 M84 182 l6 8 M116 182 l-6 8 M116 182 l0 9 M116 182 l6 8" stroke="#ffc94d" stroke-width="5" stroke-linecap="round"/>
+</svg>

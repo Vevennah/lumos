@@ -1,0 +1,4 @@
+backend/lumos.db
+**/__pycache__
+.venv
+*.zip

@@ -1,0 +1,13 @@
+# Render.com blueprint: New → Blueprint → connect the GitHub repo containing this folder.
+services:
+  - type: web
+    name: lumos
+    runtime: docker
+    plan: free
+    envVars:
+      - key: LUMOS_HOSTED
+        value: "1"
+      - key: LUMOS_ADMIN_PIN
+        sync: false          # you type the teacher PIN in the Render dashboard; it is never stored in git
+    # Free plan: the SQLite file is wiped on every redeploy/restart.
+    # For data that must persist, add a paid persistent disk mounted at /data.
