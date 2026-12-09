@@ -1,4 +1,4 @@
-/* LUMOS – main app: screens, navigation, assessment flow, results, games, parent dashboard. */
+/* LUMOS – main app: screens, navigation, assessment flow, results, games, Student Profile. */
 
 var LUMOS_STATE = { lang: "en", age: null, nick: "", session: null, lastResultId: null, busy: false };
 var app = document.getElementById("app");
@@ -488,7 +488,7 @@ function playGame(key, rec) {
 }
 
 /* =========================================================
-   5. PARENT / TEACHER DASHBOARD
+   5. STUDENT PROFILE (for parents and teachers)
    ========================================================= */
 function fmtTime(ms) {
   var s = Math.round(ms / 1000), m = Math.floor(s / 60);
@@ -558,7 +558,7 @@ function renderParent(list, id) {
     };
   }
   if (!list.length) {
-    setScreen('<div class="pd"><h1>👪 ' + t("pd_title") + "</h1>" + pinRow + "<p>" + t("pd_none") + '</p><div class="warn">' + t("pd_disclaimer") + "</div></div>" + back);
+    setScreen('<div class="pd"><h1>📋 ' + t("pd_title") + "</h1>" + pinRow + "<p>" + t("pd_none") + '</p><div class="warn">' + t("pd_disclaimer") + "</div></div>" + back);
     document.getElementById("pdBack").onclick = function () { showWelcome(0); };
     wirePin();
     return;
@@ -589,7 +589,7 @@ function renderParent(list, id) {
   var srcKey = { model: "src_model", demo: "src_demo" }[rec.source] || "src_offline";
 
   setScreen(
-    '<div class="pd"><h1>👪 ' + t("pd_title") + "</h1>" + pinRow + '<p class="no-print"><label>' + t("pd_session") + ': <select id="sessSel">' + opts + "</select></label></p>" +
+    '<div class="pd"><h1>📋 ' + t("pd_title") + "</h1>" + pinRow + '<p class="no-print"><label>' + t("pd_session") + ': <select id="sessSel">' + opts + "</select></label></p>" +
       '<div class="warn">⚠️ ' + t("pd_disclaimer") + "</div></div>" +
     '<div class="pd"><h2>' + t("pd_summary") + '</h2><div class="kv">' +
       "<div><small>" + t("pd_child") + "</small><b>" + (rec.nick ? esc(rec.nick) : t("anon")) + "</b></div>" +

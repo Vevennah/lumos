@@ -96,8 +96,8 @@ var STRINGS = {
     q_word: "Which letter is missing?",
     q_bigger: "Which number is bigger?",
     q_add: "How many apples altogether?",
-    // parent dashboard
-    pd_title: "Parent / Teacher Dashboard",
+    // Student Profile (parent / teacher view)
+    pd_title: "Student Profile",
     pd_session: "Session",
     pd_none: "No sessions saved yet. Complete an assessment first.",
     pd_summary: "Assessment summary",
@@ -258,7 +258,7 @@ var STRINGS = {
     q_word: "ಯಾವ ಅಕ್ಷರ ಬಿಟ್ಟುಹೋಗಿದೆ?",
     q_bigger: "ಯಾವ ಸಂಖ್ಯೆ ದೊಡ್ಡದು?",
     q_add: "ಒಟ್ಟು ಎಷ್ಟು ಸೇಬುಗಳು?",
-    pd_title: "ಪೋಷಕರು / ಶಿಕ್ಷಕರ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    pd_title: "ವಿದ್ಯಾರ್ಥಿ ಪ್ರೊಫೈಲ್",
     pd_session: "ಅವಧಿ",
     pd_none: "ಇನ್ನೂ ಯಾವುದೇ ಅವಧಿ ಉಳಿಸಿಲ್ಲ. ಮೊದಲು ಮೌಲ್ಯಮಾಪನ ಪೂರ್ಣಗೊಳಿಸಿ.",
     pd_summary: "ಮೌಲ್ಯಮಾಪನ ಸಾರಾಂಶ",
